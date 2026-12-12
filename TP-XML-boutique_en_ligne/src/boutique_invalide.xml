@@ -1,0 +1,27 @@
+<boutique  nom="Boutique invalide">
+    <produits>
+        <produit id="P1" categorie="jouet" enPromotion="true" enStock="true">
+            <nom>Clavier mecanique</nom>
+            <prix>-89.9</prix>
+            <stock>15</stock>
+            <tags>
+                <tag>gaming</tag>
+            </tags>
+        </produit>
+    </produits>
+    <clients>
+        <client id="C1" niveauFidelite="GOLD">
+            <nom>Ahmed Ben Ali</nom>
+            <email>ahmed@mail.com</email>
+        </client>
+    </clients>
+    <commandes>
+        <commande id="CMD1" clientRef="C1" statut="perdue">
+            <date>2026-10-01</date>
+            <lignes>
+                <ligne produitRef="P1" quantite="1"/>
+            </lignes>
+            <total>160.9</total>
+        </commande>
+    </commandes>
+</boutique>

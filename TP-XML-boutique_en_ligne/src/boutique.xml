@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<boutique nom="Ma Boutique en Ligne">
+    <produits>
+        <produit id="P1" categorie="informatique" enPromotion="true" enStock="true">
+            <nom>Clavier mecanique</nom>
+            <prix>89.9</prix>
+            <stock>15</stock>
+            <tags>
+                <tag>gaming</tag>
+                <tag>rgb</tag>
+            </tags>
+        </produit>
+        <produit id="P2" categorie="informatique" enPromotion="false" enStock="true">
+            <nom>Souris sans fil</nom>
+            <prix>35.5</prix>
+            <stock>30</stock>
+            <tags>
+                <tag>sans fil</tag>
+                <tag>ergonomique</tag>
+            </tags>
+        </produit>
+        <produit id="P3" categorie="vetement" enPromotion="false" enStock="true">
+            <nom>T-shirt coton</nom>
+            <prix>19.0</prix>
+            <stock>50</stock>
+            <tags>
+                <tag>coton</tag>
+                <tag>bio</tag>
+            </tags>
+        </produit>
+        <produit id="P4" categorie="maison" enPromotion="true" enStock="true">
+            <nom>Lampe de bureau</nom>
+            <prix>27.0</prix>
+            <stock>20</stock>
+            <tags>
+                <tag>led</tag>
+            </tags>
+        </produit>
+        <produit id="P5" categorie="informatique" enPromotion="false" enStock="false">
+            <nom>Casque audio</nom>
+            <prix>120.0</prix>
+            <stock>0</stock>
+            <tags>
+                <tag>sans fil</tag>
+                <tag>gaming</tag>
+            </tags>
+        </produit>
+        <produit id="P6" categorie="vetement" enPromotion="true" enStock="true">
+            <nom>Casquette</nom>
+            <prix>12.5</prix>
+            <stock>40</stock>
+            <tags>
+                <tag>coton</tag>
+            </tags>
+        </produit>
+    </produits>
+    <clients>
+        <client id="C1" niveauFidelite="VIP">
+            <nom>Ahmed Ben Ali</nom>
+            <email>ahmed@mail.com</email>
+        </client>
+        <client id="C2" niveauFidelite="STANDARD">
+            <nom>Sarra Trabelsi</nom>
+            <email>sarra@mail.com</email>
+        </client>
+        <client id="C3" niveauFidelite="VIP">
+            <nom>Mohamed Gharbi</nom>
+            <email>mohamed@mail.com</email>
+        </client>
+        <client id="C4" niveauFidelite="STANDARD">
+            <nom>Ines Gharbi</nom>
+            <email>ines@mail.com</email>
+        </client>
+    </clients>
+    <commandes>
+        <commande id="CMD1" clientRef="C1" statut="payee">
+            <date>2026-10-01</date>
+            <lignes>
+                <ligne produitRef="P1" quantite="1"/>
+                <ligne produitRef="P2" quantite="2"/>
+            </lignes>
+            <total>160.9</total>
+        </commande>
+        <commande id="CMD2" clientRef="C2" statut="en_attente">
+            <date>2026-10-05</date>
+            <lignes>
+                <ligne produitRef="P3" quantite="3"/>
+            </lignes>
+            <total>57.0</total>
+        </commande>
+        <commande id="CMD3" clientRef="C3" statut="payee">
+            <date>2026-10-12</date>
+            <lignes>
+                <ligne produitRef="P4" quantite="1"/>
+                <ligne produitRef="P6" quantite="2"/>
+            </lignes>
+            <total>52.0</total>
+        </commande>
+        <commande id="CMD4" clientRef="C4" statut="annulee">
+            <date>2026-10-20</date>
+            <lignes>
+                <ligne produitRef="P5" quantite="1"/>
+            </lignes>
+            <total>120.0</total>
+        </commande>
+    </commandes>
+</boutique>
